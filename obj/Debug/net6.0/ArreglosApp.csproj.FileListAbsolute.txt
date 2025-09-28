@@ -1,0 +1,15 @@
+C:\Code\arreglos\miriam\bin\Debug\net6.0\ArreglosApp.exe
+C:\Code\arreglos\miriam\bin\Debug\net6.0\ArreglosApp.deps.json
+C:\Code\arreglos\miriam\bin\Debug\net6.0\ArreglosApp.runtimeconfig.json
+C:\Code\arreglos\miriam\bin\Debug\net6.0\ArreglosApp.dll
+C:\Code\arreglos\miriam\bin\Debug\net6.0\ArreglosApp.pdb
+C:\Code\arreglos\miriam\obj\Debug\net6.0\ArreglosApp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Code\arreglos\miriam\obj\Debug\net6.0\ArreglosApp.AssemblyInfoInputs.cache
+C:\Code\arreglos\miriam\obj\Debug\net6.0\ArreglosApp.AssemblyInfo.cs
+C:\Code\arreglos\miriam\obj\Debug\net6.0\ArreglosApp.csproj.CoreCompileInputs.cache
+C:\Code\arreglos\miriam\obj\Debug\net6.0\ArreglosApp.sourcelink.json
+C:\Code\arreglos\miriam\obj\Debug\net6.0\ArreglosApp.dll
+C:\Code\arreglos\miriam\obj\Debug\net6.0\refint\ArreglosApp.dll
+C:\Code\arreglos\miriam\obj\Debug\net6.0\ArreglosApp.pdb
+C:\Code\arreglos\miriam\obj\Debug\net6.0\ArreglosApp.genruntimeconfig.cache
+C:\Code\arreglos\miriam\obj\Debug\net6.0\ref\ArreglosApp.dll
