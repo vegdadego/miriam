@@ -1,30 +1,30 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Code\\arreglos\\miriam\\ArreglosApp.csproj": {}
+    "C:\\Users\\fitch\\source\\visual\\miriam\\ArreglosApp.csproj": {}
   },
   "projects": {
-    "C:\\Code\\arreglos\\miriam\\ArreglosApp.csproj": {
+    "C:\\Users\\fitch\\source\\visual\\miriam\\ArreglosApp.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Code\\arreglos\\miriam\\ArreglosApp.csproj",
+        "projectUniqueName": "C:\\Users\\fitch\\source\\visual\\miriam\\ArreglosApp.csproj",
         "projectName": "ArreglosApp",
-        "projectPath": "C:\\Code\\arreglos\\miriam\\ArreglosApp.csproj",
-        "packagesPath": "C:\\Users\\jfytr\\.nuget\\packages\\",
-        "outputPath": "C:\\Code\\arreglos\\miriam\\obj\\",
+        "projectPath": "C:\\Users\\fitch\\source\\visual\\miriam\\ArreglosApp.csproj",
+        "packagesPath": "C:\\Users\\fitch\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\fitch\\source\\visual\\miriam\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
-          "C:\\Users\\jfytr\\AppData\\Roaming\\NuGet\\NuGet.Config"
+          "C:\\Users\\fitch\\AppData\\Roaming\\NuGet\\NuGet.Config"
         ],
         "originalTargetFrameworks": [
-          "net6.0"
+          "net9.0"
         ],
         "sources": {
           "https://api.nuget.org/v3/index.json": {}
         },
         "frameworks": {
-          "net6.0": {
-            "targetAlias": "net6.0",
+          "net9.0": {
+            "targetAlias": "net9.0",
             "projectReferences": {}
           }
         },
@@ -41,8 +41,22 @@
         "SdkAnalysisLevel": "9.0.300"
       },
       "frameworks": {
-        "net6.0": {
-          "targetAlias": "net6.0",
+        "net9.0": {
+          "targetAlias": "net9.0",
+          "dependencies": {
+            "Microsoft.AspNetCore.Mvc.NewtonsoftJson": {
+              "target": "Package",
+              "version": "[9.0.0, )"
+            },
+            "Microsoft.AspNetCore.OpenApi": {
+              "target": "Package",
+              "version": "[9.0.8, )"
+            },
+            "Swashbuckle.AspNetCore": {
+              "target": "Package",
+              "version": "[7.8.0, )"
+            }
+          },
           "imports": [
             "net461",
             "net462",
@@ -54,30 +68,15 @@
           ],
           "assetTargetFallback": true,
           "warn": true,
-          "downloadDependencies": [
-            {
-              "name": "Microsoft.AspNetCore.App.Ref",
-              "version": "[6.0.36, 6.0.36]"
-            },
-            {
-              "name": "Microsoft.NETCore.App.Host.win-x64",
-              "version": "[6.0.36, 6.0.36]"
-            },
-            {
-              "name": "Microsoft.NETCore.App.Ref",
-              "version": "[6.0.36, 6.0.36]"
-            },
-            {
-              "name": "Microsoft.WindowsDesktop.App.Ref",
-              "version": "[6.0.36, 6.0.36]"
-            }
-          ],
           "frameworkReferences": {
+            "Microsoft.AspNetCore.App": {
+              "privateAssets": "none"
+            },
             "Microsoft.NETCore.App": {
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.302\\RuntimeIdentifierGraph.json"
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.300/PortableRuntimeIdentifierGraph.json"
         }
       }
     }

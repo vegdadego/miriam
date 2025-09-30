@@ -13,9 +13,9 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("ArreglosApp")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+0939fde49339e85cb365847a22c199298dc8d491")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+8f1abc4d374d5e24d0c90c4ccd5698a314ec86f5")]
 [assembly: System.Reflection.AssemblyProductAttribute("ArreglosApp")]
-[assembly: System.Reflection.AssemblyTitleAttribute("Aplicación de Ejercicios con Arreglos")]
+[assembly: System.Reflection.AssemblyTitleAttribute("API de Ejercicios con Arreglos")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
 
 // Generado por la clase WriteCodeFragment de MSBuild.

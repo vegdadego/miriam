@@ -1,25 +1,43 @@
-using System;
-using ArreglosApp.Controllers;
+using mirian.Api.Middleware;
+using mirian.Api.Services;
+using mirian.Api.Services.Contracts;
 
-namespace ArreglosApp
+var builder = WebApplication.CreateBuilder(args);
+
+// Definición de la política CORS (en produccion reemplazar AllowAnyOrigin por orígenes concretos)
+builder.Services.AddCors(options =>
 {
-    /// <summary>
-    /// Clase principal del programa que maneja la ejecución de la aplicación de arreglos
-    /// </summary>
-    class Program
-    {
-        /// <summary>
-        /// Punto de entrada principal de la aplicación
-        /// </summary>
-        /// <param name="args">Argumentos de línea de comandos</param>
-        static void Main(string[] args)
-        {
-            Console.WriteLine("=== APLICACIÓN DE EJERCICIOS CON ARREGLOS ===");
-            Console.WriteLine("Desarrollado para resolver ejercicios de matrices y arreglos");
-            Console.WriteLine();
+	options.AddPolicy("AllowFrontendApp", policy =>
+	{
+		policy.AllowAnyOrigin()
+			  .AllowAnyHeader()
+			  .AllowAnyMethod();
+	});
+});
 
-            var menu = new Menu();
-            menu.MostrarMenu();
-        }
-    }
-}
+// Agregar servicios al contenedor
+builder.Services.AddControllers().AddNewtonsoftJson();
+
+// Registrar servicios de negocio en DI como Scoped (mejor para servicios con estado por petición)
+builder.Services.AddScoped<ICdtos, Cdtos>();
+
+var app = builder.Build();
+
+// Middleware global de manejo de excepciones
+app.UseMiddleware<ExceptionHandlingMiddleware>();
+
+// Habilitar HTTPS
+app.UseHttpsRedirection();
+
+// Aplicar política CORS nombrada
+app.UseCors("AllowFrontendApp");
+
+// Middleware de validación de requests (custom)
+app.UseRequestValidation();
+
+app.UseAuthorization();
+
+// Enrutamiento a controladores
+app.MapControllers();
+
+app.Run();
